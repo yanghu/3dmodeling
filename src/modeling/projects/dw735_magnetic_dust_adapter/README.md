@@ -1,0 +1,47 @@
+# DeWalt DW735 45° Magnetic Dust Adapter
+
+Parametric 45° elbow dust-collection adapter connecting the **DeWalt DW735 / DW735X** thickness planer directly to the standardized **6-magnet 100 mm magnetic dust host interface** (`docs/specs/magnetic_interface.md`), using **single-magnet pocket depth (3.20 mm)** for 12×3 mm round neodymium magnets.
+
+## Included Build Targets
+
+Run `uv run modeling build dw735_magnetic_dust_adapter` to generate `.step`, `.stl`, `.3mf`, and `_preview.png` files in `dist/dw735_magnetic_dust_adapter/`:
+
+1. **`dw735_magnetic_adapter_45deg_right`** — Direct bayonet collar with 4 clock angles `(135°, 180°, 225°, 270°)` biasing the 45° bend toward the **Right / Up-Right / Up / Up-Left** side when standing behind the planer outfeed.
+2. **`dw735_magnetic_adapter_45deg_left`** — Direct bayonet collar with 4 clock angles `(90°, 135°, 180°, 225°)` providing **Up-Right / Up / Up-Left / Left** orientations.
+3. **`dw735_bayonet_test_ring`** — ~15-minute standalone collar test ring (1 J-slot + 1 spring detent hole + 84 mm top grip lip) to verify snug fit on your specific DW735 shroud stub before printing the full elbow.
+4. **`magnetic_pocket_test_coupon`** — ~15-minute 2-pocket + seal-groove test coupon printed in the exact same Datum-A-down orientation to verify 12×3 mm magnet press-fit and TPU seal fit.
+
+## Key Dimensions
+
+- **DW735 Bayonet Collar** (replaces OEM `5140011-48`, mounts directly onto `5140010-00` shroud stub):
+  - Inner diameter: `71.20 mm` (nominal 71.0 mm stub + 0.20 mm FDM clearance)
+  - Wall thickness: `3.80 mm` → **Outer diameter `78.80 mm`** (`< 80.2 mm` housing recess — prevents outer rubbing)
+  - Collar engagement length: `18.00 mm`, with `0.50 mm` inner / `0.60 mm` outer lead-in chamfers
+  - Ramped J-slots (`6.50 mm` wide, `14.5°` clockwise lock twist, `7.50 -> 9.00 mm` axial pull-in cam) + opposing `Ø6.75 mm` spring-pin detent holes at `Z = 7.875 mm`
+- **45° Duct Transition**:
+  - Centerline bend radius `80.0 mm`, `15.0 mm` vertical taper below bend (`Ø90.0 mm -> Ø78.0 mm -> Ø71.2 mm`)
+  - Overhang angles kept `<= 47.1°` so the curved duct prints **without internal supports**
+  - Clearance from magnetic flange back to DW735 rear housing plane: `>= 29 mm`
+- **Magnetic Host Interface (`docs/specs/magnetic_interface.md`)**:
+  - 6 blind magnet pockets on `Ø122.00 mm` PCD (`R = 61.00 mm`, `60°` spacing, Magnet #0 at `(+61, 0)`)
+  - Straight pocket `Ø12.10 mm` (`0.50 × 0.50 mm` chamfer → `Ø13.10 mm` at Datum A)
+  - **Single-magnet pocket depth: `3.20 mm`** (for one `12 × 3 mm` magnet + `0.20 mm` axial clearance)
+  - Concentric annular seal groove: `Ø96.90 mm` ID × `Ø105.20 mm` OD × `1.90 mm` depth (`0.50 mm` edge chamfers)
+  - Flange thickness: `8.00 mm` (leaves `4.80 mm` solid backing behind magnet pockets)
+
+## Recommended 3D Printing Settings
+
+- **Material**: **PETG** (recommended) or **ABS/ASA** — resists planer motor warmth and chip impacts better than PLA.
+- **Orientation**: Print as exported — **Datum A flat on the build plate (`Z = 0`)**.
+- **Supports**:
+  - **None inside the bore or J-slots**.
+  - Optional tiny **touching-buildplate supports** only inside the 6 shallow `3.20 mm` magnet pocket ceilings (many printers bridge `Ø12.1 mm` cleanly, or use snug paint-on support only on pocket centers).
+- **Walls / Infill**: `0.20 mm` layer height, `4` perimeters (`~1.6–1.8 mm`), `20%` Gyroid infill (`100%` infill recommended for `dw735_bayonet_test_ring` or around collar if printing with thinner nozzles).
+
+## Recommended Fit & Assembly Workflow
+
+1. Print **`dw735_bayonet_test_ring`** and **`magnetic_pocket_test_coupon`** first (~15 min each).
+2. Test-fit `dw735_bayonet_test_ring` onto your DW735 rear stub (press lock button, push straight on, twist clockwise until button clicks). If too tight/loose on your printer, adjust `inner_diameter` in `params.py` (e.g., `71.0–71.6 mm`).
+3. Test-fit two `12 × 3 mm` magnets in `magnetic_pocket_test_coupon` and check mating alignment against your existing hose magnetic adapter. Adjust `magnet_pocket_diameter` if needed (`12.10–12.30 mm`).
+4. **Check magnet polarity BEFORE gluing!** Record and enforce the same pole orientation across all 6 pockets (`INTERFACE_SPEC.md` Rule 4) so the adapter mates cleanly in every 60° clocked position and matches your hose end. Ensure installed magnets sit flush or slightly below Datum A.
+5. Print `dw735_magnetic_adapter_45deg_right` (or `left` depending on your shop hose routing).

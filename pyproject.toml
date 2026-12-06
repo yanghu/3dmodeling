@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "modeling"
+version = "0.1.0"
+description = "Parametric 3D-printable CAD models built with Build123D"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "build123d>=0.10.0",
+    "numpy>=1.26",
+    "matplotlib>=3.8",
+    "pillow>=10.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+modeling = "modeling.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/modeling"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

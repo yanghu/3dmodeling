@@ -1,0 +1,1 @@
+"""Shared reusable CAD components."""
