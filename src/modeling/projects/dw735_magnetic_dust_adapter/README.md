@@ -2,14 +2,23 @@
 
 Parametric 45° elbow dust-collection adapter connecting the **DeWalt DW735 / DW735X** thickness planer directly to the standardized **6-magnet 100 mm magnetic dust host interface** (`docs/specs/magnetic_interface.md`), using **single-magnet pocket depth (3.20 mm)** for 12×3 mm round neodymium magnets.
 
-## Included Build Targets
+## Included Build Targets & Downloads
 
-Run `uv run modeling build dw735_magnetic_dust_adapter` to generate `.step`, `.stl`, `.3mf`, and `_preview.png` files in `dist/dw735_magnetic_dust_adapter/`:
+All generated `.3mf`, `.stl`, `.step`, and preview images are committed in [`dist/dw735_magnetic_dust_adapter/`](../../../../dist/dw735_magnetic_dust_adapter/) (regenerate anytime via `uv run modeling build dw735_magnetic_dust_adapter`):
 
-1. **`dw735_magnetic_adapter_45deg_right`** — Direct bayonet collar with 4 clock angles `(135°, 180°, 225°, 270°)` biasing the 45° bend toward the **Right / Up-Right / Up / Up-Left** side when standing behind the planer outfeed.
-2. **`dw735_magnetic_adapter_45deg_left`** — Direct bayonet collar with 4 clock angles `(90°, 135°, 180°, 225°)` providing **Up-Right / Up / Up-Left / Left** orientations.
-3. **`dw735_bayonet_test_ring`** — ~15-minute standalone collar test ring (1 J-slot + 1 spring detent hole + 84 mm top grip lip) to verify snug fit on your specific DW735 shroud stub before printing the full elbow.
-4. **`magnetic_pocket_test_coupon`** — ~15-minute 2-pocket + seal-groove test coupon printed in the exact same Datum-A-down orientation to verify 12×3 mm magnet press-fit and TPU seal fit.
+| Part | Description | Downloads |
+| --- | --- | --- |
+| **`dw735_magnetic_adapter_45deg_right`** | 4 clock angles `(135°, 180°, 225°, 270°)` biasing hose toward **Right / Up-Right / Up / Up-Left** | [3MF](../../../../dist/dw735_magnetic_dust_adapter/dw735_magnetic_adapter_45deg_right.3mf) · [STL](../../../../dist/dw735_magnetic_dust_adapter/dw735_magnetic_adapter_45deg_right.stl) · [STEP](../../../../dist/dw735_magnetic_dust_adapter/dw735_magnetic_adapter_45deg_right.step) |
+| **`dw735_magnetic_adapter_45deg_left`** | 4 clock angles `(90°, 135°, 180°, 225°)` biasing hose toward **Up-Right / Up / Up-Left / Left** | [3MF](../../../../dist/dw735_magnetic_dust_adapter/dw735_magnetic_adapter_45deg_left.3mf) · [STL](../../../../dist/dw735_magnetic_dust_adapter/dw735_magnetic_adapter_45deg_left.stl) · [STEP](../../../../dist/dw735_magnetic_dust_adapter/dw735_magnetic_adapter_45deg_left.step) |
+| **`dw735_bayonet_test_ring`** | ~15-min collar fit-test ring (1 J-slot + 1 spring hole + 84 mm grip lip) | [3MF](../../../../dist/dw735_magnetic_dust_adapter/dw735_bayonet_test_ring.3mf) · [STL](../../../../dist/dw735_magnetic_dust_adapter/dw735_bayonet_test_ring.stl) · [STEP](../../../../dist/dw735_magnetic_dust_adapter/dw735_bayonet_test_ring.step) |
+| **`magnetic_pocket_test_coupon`** | ~15-min 2-pocket (`12×3 mm` single depth) + seal-groove fit-test coupon | [3MF](../../../../dist/dw735_magnetic_dust_adapter/magnetic_pocket_test_coupon.3mf) · [STL](../../../../dist/dw735_magnetic_dust_adapter/magnetic_pocket_test_coupon.stl) · [STEP](../../../../dist/dw735_magnetic_dust_adapter/magnetic_pocket_test_coupon.step) |
+
+### Preview Sheets
+
+![Right 45-degree Adapter](../../../../dist/dw735_magnetic_dust_adapter/dw735_magnetic_adapter_45deg_right_preview.png)
+![Left 45-degree Adapter](../../../../dist/dw735_magnetic_dust_adapter/dw735_magnetic_adapter_45deg_left_preview.png)
+![DW735 Bayonet Test Ring](../../../../dist/dw735_magnetic_dust_adapter/dw735_bayonet_test_ring_preview.png)
+![Magnetic Pocket Test Coupon](../../../../dist/dw735_magnetic_dust_adapter/magnetic_pocket_test_coupon_preview.png)
 
 ## Key Dimensions
 

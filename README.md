@@ -2,7 +2,7 @@
 
 Parametric, test-verified 3D-printable CAD repository powered by **Python 3.12**, **Build123D** (OpenCascade B-Rep kernel), and **`uv`**.
 
-Every project lives as typed, version-controlled Python code that exports **`.step`**, **`.stl`**, **`.3mf`**, **`manifest.json`**, and **2×2 orthographic/cross-section PNG previews** on demand — keeping generated meshes out of git (`dist/` is gitignored per `docs/specs/magnetic_interface.md` Rule 7).
+Every project lives as typed, version-controlled Python code that exports **`.step`**, **`.stl`**, **`.3mf`**, **`manifest.json`**, and **2×2 orthographic/cross-section PNG previews** into `dist/<project>/` so ready-to-print releases can be downloaded directly from GitHub.
 
 ## Quick Start
 
@@ -31,6 +31,7 @@ make build PROJECT=dw735_magnetic_dust_adapter
 ## Repository Structure
 
 ```text
+├── dist/                            # Ready-to-print STEP / STL / 3MF / PNG previews
 ├── docs/specs/
 │   └── magnetic_interface.md        # Controlled magnetic interface specification
 ├── reference/
@@ -62,4 +63,4 @@ Reuse shared interfaces from `modeling.common` (such as `MagneticInterfaceParams
 
 ## Registered Projects
 
-- [`dw735_magnetic_dust_adapter`](src/modeling/projects/dw735_magnetic_dust_adapter/README.md) — 45° elbow magnetic dust port adapter for DeWalt DW735 / DW735X planers (single 12×3 mm magnet pockets, 4-position bayonet mount, plus quick fit-test coupons).
+- [`dw735_magnetic_dust_adapter`](src/modeling/projects/dw735_magnetic_dust_adapter/README.md) — 45° elbow magnetic dust port adapter for DeWalt DW735 / DW735X planers (single 12×3 mm magnet pockets, 4-position bayonet mount, plus quick fit-test coupons). Download built files directly from [`dist/dw735_magnetic_dust_adapter/`](dist/dw735_magnetic_dust_adapter/).

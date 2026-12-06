@@ -1,0 +1,276 @@
+{
+  "parts": [
+    {
+      "name": "dw735_magnetic_adapter_45deg_right",
+      "is_valid": true,
+      "solid_count": 1,
+      "volume_cm3": 122.9,
+      "estimated_mass_g": {
+        "solid_petg_100pct": 156.1,
+        "printed_petg_typical": 124.9
+      },
+      "bbox_mm": {
+        "min": [
+          -69.5,
+          -61.328,
+          -0.0
+        ],
+        "max": [
+          69.5,
+          61.328,
+          119.732
+        ],
+        "size": [
+          139.0,
+          122.655,
+          119.732
+        ]
+      },
+      "files": {
+        "step": "dw735_magnetic_adapter_45deg_right.step",
+        "stl": "dw735_magnetic_adapter_45deg_right.stl",
+        "3mf": "dw735_magnetic_adapter_45deg_right.3mf",
+        "preview_png": "dw735_magnetic_adapter_45deg_right_preview.png"
+      }
+    },
+    {
+      "name": "dw735_magnetic_adapter_45deg_left",
+      "is_valid": true,
+      "solid_count": 1,
+      "volume_cm3": 122.9,
+      "estimated_mass_g": {
+        "solid_petg_100pct": 156.1,
+        "printed_petg_typical": 124.9
+      },
+      "bbox_mm": {
+        "min": [
+          -69.5,
+          -61.328,
+          -0.0
+        ],
+        "max": [
+          69.5,
+          61.328,
+          119.732
+        ],
+        "size": [
+          139.0,
+          122.655,
+          119.732
+        ]
+      },
+      "files": {
+        "step": "dw735_magnetic_adapter_45deg_left.step",
+        "stl": "dw735_magnetic_adapter_45deg_left.stl",
+        "3mf": "dw735_magnetic_adapter_45deg_left.3mf",
+        "preview_png": "dw735_magnetic_adapter_45deg_left_preview.png"
+      }
+    },
+    {
+      "name": "dw735_bayonet_test_ring",
+      "is_valid": true,
+      "solid_count": 1,
+      "volume_cm3": 18.94,
+      "estimated_mass_g": {
+        "solid_petg_100pct": 24.1,
+        "printed_petg_typical": 19.2
+      },
+      "bbox_mm": {
+        "min": [
+          -42.0,
+          -42.0,
+          -0.0
+        ],
+        "max": [
+          42.0,
+          42.0,
+          18.0
+        ],
+        "size": [
+          84.0,
+          84.0,
+          18.0
+        ]
+      },
+      "files": {
+        "step": "dw735_bayonet_test_ring.step",
+        "stl": "dw735_bayonet_test_ring.stl",
+        "3mf": "dw735_bayonet_test_ring.3mf",
+        "preview_png": "dw735_bayonet_test_ring_preview.png"
+      }
+    },
+    {
+      "name": "magnetic_pocket_test_coupon",
+      "is_valid": true,
+      "solid_count": 1,
+      "volume_cm3": 10.18,
+      "estimated_mass_g": {
+        "solid_petg_100pct": 12.9,
+        "printed_petg_typical": 10.3
+      },
+      "bbox_mm": {
+        "min": [
+          6.577,
+          -61.328,
+          -0.0
+        ],
+        "max": [
+          69.5,
+          20.202,
+          8.0
+        ],
+        "size": [
+          62.923,
+          81.529,
+          8.0
+        ]
+      },
+      "files": {
+        "step": "magnetic_pocket_test_coupon.step",
+        "stl": "magnetic_pocket_test_coupon.stl",
+        "3mf": "magnetic_pocket_test_coupon.3mf",
+        "preview_png": "magnetic_pocket_test_coupon_preview.png"
+      }
+    }
+  ],
+  "metadata": {
+    "project": "dw735_magnetic_dust_adapter",
+    "variants": {
+      "dw735_magnetic_adapter_45deg_right": {
+        "elbow_hand": "right",
+        "bend_angle_deg": 45.0,
+        "bend_radius": 80.0,
+        "flange_taper_length": 15.0,
+        "elbow_start_id": 78.0,
+        "neck_wall_start": 4.0,
+        "flange_root_fillet": 3.0,
+        "interface": {
+          "magnet_count": 6,
+          "magnet_pcd": 122.0,
+          "magnet_pocket_diameter": 12.1,
+          "magnet_pocket_depth": 3.2,
+          "magnet_entry_chamfer": 0.5,
+          "seal_id": 96.9,
+          "seal_od": 105.2,
+          "seal_depth": 1.9,
+          "seal_entry_chamfer": 0.5,
+          "bore_diameter": 90.0,
+          "flange_thickness": 8.0,
+          "flange_base_radius": 56.0,
+          "flange_lobe_radius": 8.5,
+          "flange_lobe_blend_radius": 12.0,
+          "outer_edge_chamfer": 0.5,
+          "clocking_angle_deg": 0.0
+        },
+        "collar": {
+          "inner_diameter": 71.2,
+          "wall_thickness": 3.8,
+          "collar_length": 18.0,
+          "rim_inner_chamfer": 0.5,
+          "rim_outer_chamfer": 0.6,
+          "spring_hole_z": 7.875,
+          "spring_hole_diameter": 6.75,
+          "slot_width": 6.5,
+          "slot_entry_z": 7.5,
+          "slot_locked_z": 9.0,
+          "slot_twist_angle_deg": 14.5,
+          "clock_angles_deg": [
+            135.0,
+            180.0,
+            225.0,
+            270.0
+          ],
+          "max_housing_od": 79.8,
+          "min_feature_gap_deg": 8.0
+        }
+      },
+      "dw735_magnetic_adapter_45deg_left": {
+        "elbow_hand": "left",
+        "bend_angle_deg": 45.0,
+        "bend_radius": 80.0,
+        "flange_taper_length": 15.0,
+        "elbow_start_id": 78.0,
+        "neck_wall_start": 4.0,
+        "flange_root_fillet": 3.0,
+        "interface": {
+          "magnet_count": 6,
+          "magnet_pcd": 122.0,
+          "magnet_pocket_diameter": 12.1,
+          "magnet_pocket_depth": 3.2,
+          "magnet_entry_chamfer": 0.5,
+          "seal_id": 96.9,
+          "seal_od": 105.2,
+          "seal_depth": 1.9,
+          "seal_entry_chamfer": 0.5,
+          "bore_diameter": 90.0,
+          "flange_thickness": 8.0,
+          "flange_base_radius": 56.0,
+          "flange_lobe_radius": 8.5,
+          "flange_lobe_blend_radius": 12.0,
+          "outer_edge_chamfer": 0.5,
+          "clocking_angle_deg": 0.0
+        },
+        "collar": {
+          "inner_diameter": 71.2,
+          "wall_thickness": 3.8,
+          "collar_length": 18.0,
+          "rim_inner_chamfer": 0.5,
+          "rim_outer_chamfer": 0.6,
+          "spring_hole_z": 7.875,
+          "spring_hole_diameter": 6.75,
+          "slot_width": 6.5,
+          "slot_entry_z": 7.5,
+          "slot_locked_z": 9.0,
+          "slot_twist_angle_deg": 14.5,
+          "clock_angles_deg": [
+            90.0,
+            135.0,
+            180.0,
+            225.0
+          ],
+          "max_housing_od": 79.8,
+          "min_feature_gap_deg": 8.0
+        }
+      },
+      "dw735_bayonet_test_ring": {
+        "inner_diameter": 71.2,
+        "wall_thickness": 3.8,
+        "collar_length": 18.0,
+        "rim_inner_chamfer": 0.5,
+        "rim_outer_chamfer": 0.6,
+        "spring_hole_z": 7.875,
+        "spring_hole_diameter": 6.75,
+        "slot_width": 6.5,
+        "slot_entry_z": 7.5,
+        "slot_locked_z": 9.0,
+        "slot_twist_angle_deg": 14.5,
+        "clock_angles_deg": [
+          135.0,
+          180.0,
+          225.0,
+          270.0
+        ],
+        "max_housing_od": 79.8,
+        "min_feature_gap_deg": 8.0
+      },
+      "magnetic_pocket_test_coupon": {
+        "magnet_count": 6,
+        "magnet_pcd": 122.0,
+        "magnet_pocket_diameter": 12.1,
+        "magnet_pocket_depth": 3.2,
+        "magnet_entry_chamfer": 0.5,
+        "seal_id": 96.9,
+        "seal_od": 105.2,
+        "seal_depth": 1.9,
+        "seal_entry_chamfer": 0.5,
+        "bore_diameter": 90.0,
+        "flange_thickness": 8.0,
+        "flange_base_radius": 56.0,
+        "flange_lobe_radius": 8.5,
+        "flange_lobe_blend_radius": 12.0,
+        "outer_edge_chamfer": 0.5,
+        "clocking_angle_deg": 0.0
+      }
+    }
+  }
+}
