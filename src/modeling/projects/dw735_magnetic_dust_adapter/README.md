@@ -42,9 +42,12 @@ All generated `.3mf`, `.stl`, `.step`, and preview images are committed in [`dis
 
 - **Material**: **PETG** (recommended) or **ABS/ASA** — resists planer motor warmth and chip impacts better than PLA.
 - **Orientation**: Print as exported — **Datum A flat on the build plate (`Z = 0`)**.
-- **Supports**:
-  - **None inside the bore or J-slots**.
-  - Optional tiny **touching-buildplate supports** only inside the 6 shallow `3.20 mm` magnet pocket ceilings (many printers bridge `Ø12.1 mm` cleanly, or use snug paint-on support only on pocket centers).
+- **Supports (Required for Bayonet Hooks & Recommended for Magnet Pockets)**:
+  - Enable **Tree / Organic supports** (`Touching buildplate` / build-plate-only, overhang threshold `45–50°`).
+  - **Bayonet collar (`Z ≈ 84–118 mm`)**: Because the collar exits at 45°, the upper J-slot hook tips (`135°` on the right variant; `90°` & `135°` on the left variant) and horizontal sections (`180°`) overhang/cantilever and **require support**. Tree supports reach up around the outside cleanly without filling the interior airflow duct.
+  - **Magnet pockets (`Z = 3.2 mm`)**: Supports inside the 6 shallow `Ø12.1 mm` blind pockets keep the pocket roofs flat so `12 × 3 mm` magnets sit flush without bridging sag.
+  - **Curved 45° duct bore (`Z = 8–70 mm`)**: Max overhang is `47.1°` — keep supports **off** inside the duct interior (build-plate-only / support blockers inside the bore).
+  - **`dw735_bayonet_test_ring`**: Prints flat on `Z = 0` with zero floating hook tips, though adding build-plate support under the upper J-slot arch (`Z ≈ 10.8–12.3 mm`) keeps the slot ceiling crisp.
 - **Walls / Infill**: `0.20 mm` layer height, `4` perimeters (`~1.6–1.8 mm`), `20%` Gyroid infill (`100%` infill recommended for `dw735_bayonet_test_ring` or around collar if printing with thinner nozzles).
 
 ## Recommended Fit & Assembly Workflow

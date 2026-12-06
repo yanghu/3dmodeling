@@ -22,6 +22,7 @@ from build123d import (
     Location,
     Part,
     Plane,
+    Polygon,
     ThreePointArc,
     Wire,
     loft,
@@ -221,17 +222,14 @@ def build_dw735_magnetic_adapter(params: DW735MagneticAdapterParams) -> Part:
     outer_body = Part((outer_body + elbow_outer + collar_outer).wrapped)
 
     # --- 2. Continuous inner bore solid ---
-    flange_bore = Location((0.0, 0.0, -1.5)) * Cylinder(
-        radius=r_bore_flange,
-        height=z_flange_top + 1.8,
-        align=(Align.CENTER, Align.CENTER, Align.MIN),
+    lower_bore_profile = Plane.XZ * Polygon(
+        (0.0, -1.5),
+        (r_bore_flange, -1.5),
+        (r_bore_flange, z_flange_top),
+        (r_in_mid, z_arc0),
+        (0.0, z_arc0),
     )
-    taper_bore = Location((0.0, 0.0, z_flange_top)) * Cone(
-        bottom_radius=r_bore_flange,
-        top_radius=r_in_mid,
-        height=params.flange_taper_length,
-        align=(Align.CENTER, Align.CENTER, Align.MIN),
-    )
+    lower_bore = revolve(lower_bore_profile, axis=Axis.Z, revolution_arc=360.0)
     elbow_bore = _elbow_loft(
         z_arc0=z_arc0,
         bend_radius=params.bend_radius,
@@ -251,7 +249,7 @@ def build_dw735_magnetic_adapter(params: DW735MagneticAdapterParams) -> Part:
         )
     )
 
-    full_bore = flange_bore + taper_bore + elbow_bore + collar_bore
+    full_bore = lower_bore + elbow_bore + collar_bore
     hollow_body = Part((outer_body - full_bore).wrapped)
 
     # --- 3. Magnetic interface pockets + seal groove on Datum A (Z = 0) ---

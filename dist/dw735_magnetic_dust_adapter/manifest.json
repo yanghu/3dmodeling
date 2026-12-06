@@ -4,7 +4,7 @@
       "name": "dw735_magnetic_adapter_45deg_right",
       "is_valid": true,
       "solid_count": 1,
-      "volume_cm3": 122.9,
+      "volume_cm3": 122.91,
       "estimated_mass_g": {
         "solid_petg_100pct": 156.1,
         "printed_petg_typical": 124.9
@@ -37,7 +37,7 @@
       "name": "dw735_magnetic_adapter_45deg_left",
       "is_valid": true,
       "solid_count": 1,
-      "volume_cm3": 122.9,
+      "volume_cm3": 122.91,
       "estimated_mass_g": {
         "solid_petg_100pct": 156.1,
         "printed_petg_typical": 124.9

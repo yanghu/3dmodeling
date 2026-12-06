@@ -154,6 +154,20 @@ def test_full_adapters_right_and_left(elbow_hand: str) -> None:
         min_clearance = min(min_clearance, clearance_to_housing)
     assert min_clearance >= 25.0
 
+    # Verify smooth internal duct bore (no horizontal ledge at Z=8.3 mm or Z=4..60 mm)
+    internal_steps = [
+        fc
+        for fc in adapter.faces()
+        if fc.geom_type == GeomType.PLANE
+        and 4.0 < fc.center().Z < 60.0
+        and abs(fc.normal_at(fc.center()).Z) > 0.95
+        and not (
+            abs(fc.center().Z - iface.flange_thickness) < 0.05
+            and fc.area > 2000.0
+        )
+    ]
+    assert len(internal_steps) == 0
+
 
 def test_export_and_step_roundtrip(tmp_path: Path) -> None:
     params = DW735MagneticAdapterParams(elbow_hand="right")
