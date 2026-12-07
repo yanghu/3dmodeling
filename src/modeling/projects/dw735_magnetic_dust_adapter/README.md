@@ -36,12 +36,15 @@ All generated `.3mf`, `.stl`, `.step`, and preview images are committed in [`dis
   - Straight pocket `Ø12.10 mm` (`0.50 × 0.50 mm` chamfer → `Ø13.10 mm` at Datum A)
   - **Single-magnet pocket depth: `3.20 mm`** (for one `12 × 3 mm` magnet + `0.20 mm` axial clearance)
   - Concentric annular seal groove: `Ø96.90 mm` ID × `Ø105.20 mm` OD × `1.90 mm` depth (`0.50 mm` edge chamfers)
-  - Flange thickness: `8.00 mm` (leaves `4.80 mm` solid backing behind magnet pockets)
+  - Flange thickness: `7.00 mm` (leaves `3.80 mm` solid backing behind magnet pockets; broad `R62 mm` / `R20.5 mm` lobe shoulders give a wide build-plate footprint to resist ear warping)
 
 ## Recommended 3D Printing Settings
 
 - **Material**: **PETG** (recommended) or **ABS/ASA** — resists planer motor warmth and chip impacts better than PLA.
 - **Orientation**: Print as exported — **Datum A flat on the build plate (`Z = 0`)**.
+- **Bed Adhesion & Anti-Warping (Important for Magnet Mating Flatness)**:
+  - Add a **`5–8 mm` outer brim** (and optionally ear-tabs/mouse-ears if printing in ABS/ASA or in a drafty room).
+  - Clean the build plate with dish soap / IPA, keep **part cooling fan OFF for the first 3–4 layers**, and allow the bed to cool before popping the part off so the 6 magnet lobes stay dead-flat against Datum A.
 - **Supports (Required for Bayonet Hooks & Recommended for Magnet Pockets)**:
   - Enable **Tree / Organic supports** (`Touching buildplate` / build-plate-only, overhang threshold `45–50°`).
   - **Bayonet collar (`Z ≈ 84–118 mm`)**: Because the collar exits at 45°, the upper J-slot hook tips (`135°` on the right variant; `90°` & `135°` on the left variant) and horizontal sections (`180°`) overhang/cantilever and **require support**. Tree supports reach up around the outside cleanly without filling the interior airflow duct.

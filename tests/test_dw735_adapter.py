@@ -140,7 +140,7 @@ def test_full_adapters_right_and_left(elbow_hand: str) -> None:
     # Verify minimum clearance from flange back (Z = 8.0, outer R = 69.5)
     # to DW735 rear housing plane (4.0 mm behind collar rim along collar z_dir)
     rim = collar_plane.origin
-    max_flange_r = iface.magnet_pcd / 2.0 + iface.flange_lobe_radius
+    max_flange_r = iface.flange_outer_radius
     z_flange_back = iface.flange_thickness
     min_clearance = float("inf")
     for deg in range(0, 360, 5):

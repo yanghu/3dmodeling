@@ -4,26 +4,26 @@
       "name": "dw735_magnetic_adapter_45deg_right",
       "is_valid": true,
       "solid_count": 1,
-      "volume_cm3": 122.91,
+      "volume_cm3": 132.37,
       "estimated_mass_g": {
-        "solid_petg_100pct": 156.1,
-        "printed_petg_typical": 124.9
+        "solid_petg_100pct": 168.1,
+        "printed_petg_typical": 134.5
       },
       "bbox_mm": {
         "min": [
           -69.5,
-          -61.328,
+          -62.935,
           -0.0
         ],
         "max": [
           69.5,
-          61.328,
-          119.732
+          62.935,
+          118.732
         ],
         "size": [
           139.0,
-          122.655,
-          119.732
+          125.87,
+          118.732
         ]
       },
       "files": {
@@ -37,26 +37,26 @@
       "name": "dw735_magnetic_adapter_45deg_left",
       "is_valid": true,
       "solid_count": 1,
-      "volume_cm3": 122.91,
+      "volume_cm3": 132.37,
       "estimated_mass_g": {
-        "solid_petg_100pct": 156.1,
-        "printed_petg_typical": 124.9
+        "solid_petg_100pct": 168.1,
+        "printed_petg_typical": 134.5
       },
       "bbox_mm": {
         "min": [
           -69.5,
-          -61.328,
+          -62.935,
           -0.0
         ],
         "max": [
           69.5,
-          61.328,
-          119.732
+          62.935,
+          118.732
         ],
         "size": [
           139.0,
-          122.655,
-          119.732
+          125.87,
+          118.732
         ]
       },
       "files": {
@@ -103,26 +103,26 @@
       "name": "magnetic_pocket_test_coupon",
       "is_valid": true,
       "solid_count": 1,
-      "volume_cm3": 10.18,
+      "volume_cm3": 12.81,
       "estimated_mass_g": {
-        "solid_petg_100pct": 12.9,
-        "printed_petg_typical": 10.3
+        "solid_petg_100pct": 16.3,
+        "printed_petg_typical": 13.0
       },
       "bbox_mm": {
         "min": [
           6.577,
-          -61.328,
+          -62.935,
           -0.0
         ],
         "max": [
           69.5,
-          20.202,
-          8.0
+          22.547,
+          7.0
         ],
         "size": [
           62.923,
-          81.529,
-          8.0
+          85.483,
+          7.0
         ]
       },
       "files": {
@@ -155,11 +155,12 @@
           "seal_depth": 1.9,
           "seal_entry_chamfer": 0.5,
           "bore_diameter": 90.0,
-          "flange_thickness": 8.0,
-          "flange_base_radius": 56.0,
-          "flange_lobe_radius": 8.5,
-          "flange_lobe_blend_radius": 12.0,
-          "outer_edge_chamfer": 0.5,
+          "flange_thickness": 7.0,
+          "flange_base_radius": 62.0,
+          "flange_lobe_center_radius": 49.0,
+          "flange_lobe_radius": 20.5,
+          "flange_lobe_blend_radius": 30.0,
+          "outer_edge_chamfer": 0.3,
           "clocking_angle_deg": 0.0
         },
         "collar": {
@@ -203,11 +204,12 @@
           "seal_depth": 1.9,
           "seal_entry_chamfer": 0.5,
           "bore_diameter": 90.0,
-          "flange_thickness": 8.0,
-          "flange_base_radius": 56.0,
-          "flange_lobe_radius": 8.5,
-          "flange_lobe_blend_radius": 12.0,
-          "outer_edge_chamfer": 0.5,
+          "flange_thickness": 7.0,
+          "flange_base_radius": 62.0,
+          "flange_lobe_center_radius": 49.0,
+          "flange_lobe_radius": 20.5,
+          "flange_lobe_blend_radius": 30.0,
+          "outer_edge_chamfer": 0.3,
           "clocking_angle_deg": 0.0
         },
         "collar": {
@@ -264,11 +266,12 @@
         "seal_depth": 1.9,
         "seal_entry_chamfer": 0.5,
         "bore_diameter": 90.0,
-        "flange_thickness": 8.0,
-        "flange_base_radius": 56.0,
-        "flange_lobe_radius": 8.5,
-        "flange_lobe_blend_radius": 12.0,
-        "outer_edge_chamfer": 0.5,
+        "flange_thickness": 7.0,
+        "flange_base_radius": 62.0,
+        "flange_lobe_center_radius": 49.0,
+        "flange_lobe_radius": 20.5,
+        "flange_lobe_blend_radius": 30.0,
+        "outer_edge_chamfer": 0.3,
         "clocking_angle_deg": 0.0
       }
     }

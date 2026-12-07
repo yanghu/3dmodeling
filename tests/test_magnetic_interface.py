@@ -9,6 +9,7 @@ import pytest
 
 from modeling.common.magnetic_interface import (
     MagneticInterfaceParams,
+    build_flange_2d_profile,
     build_magnetic_flange,
     build_magnetic_test_coupon,
     magnet_pocket_centers,
@@ -24,6 +25,23 @@ def test_standalone_flange_is_valid_single_solid() -> None:
     bbox = flange.bounding_box()
     assert bbox.max.Z == pytest.approx(0.0, abs=1e-4)
     assert bbox.min.Z == pytest.approx(-params.flange_thickness, abs=1e-4)
+
+
+def test_broad_flange_footprint_and_pocket_wall_margin() -> None:
+    params = MagneticInterfaceParams()
+    profile = build_flange_2d_profile(params)
+    ring_area = profile.area - math.pi * (params.bore_diameter / 2.0) ** 2
+    assert ring_area >= 6500.0
+
+    # Verify minimum radial wall outside every straight magnet pocket (R=6.05) >= 2.0 mm
+    r_straight = params.magnet_pocket_diameter / 2.0
+    for cx, cy in magnet_pocket_centers(params):
+        min_wall = float("inf")
+        for edge in profile.outer_wire().edges():
+            for i in range(41):
+                pt = edge.position_at(i / 40.0)
+                min_wall = min(min_wall, math.hypot(pt.X - cx, pt.Y - cy) - r_straight)
+        assert min_wall >= 2.0
 
 
 def test_six_magnet_pockets_geometry() -> None:

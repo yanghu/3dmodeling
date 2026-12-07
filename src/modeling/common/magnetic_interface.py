@@ -48,12 +48,20 @@ class MagneticInterfaceParams:
     seal_depth: float = 1.90
     seal_entry_chamfer: float = 0.50
     bore_diameter: float = 90.00
-    flange_thickness: float = 8.00
-    flange_base_radius: float = 56.00
-    flange_lobe_radius: float = 8.50
-    flange_lobe_blend_radius: float = 12.0
-    outer_edge_chamfer: float = 0.50
+    flange_thickness: float = 7.00
+    flange_base_radius: float = 62.00
+    flange_lobe_center_radius: float = 49.00
+    flange_lobe_radius: float = 20.50
+    flange_lobe_blend_radius: float = 30.0
+    outer_edge_chamfer: float = 0.30
     clocking_angle_deg: float = 0.0
+
+    @property
+    def flange_outer_radius(self) -> float:
+        return max(
+            self.flange_base_radius,
+            self.flange_lobe_center_radius + self.flange_lobe_radius,
+        )
 
     def __post_init__(self) -> None:
         if self.magnet_count < 3:
@@ -79,15 +87,19 @@ class MagneticInterfaceParams:
             raise ValueError(
                 "flange_base_radius must leave solid material outside the seal groove"
             )
+        if self.flange_lobe_center_radius < 0 or self.flange_lobe_radius <= 0:
+            raise ValueError(
+                "flange_lobe_center_radius must be >= 0 and flange_lobe_radius must be positive"
+            )
         pocket_outer_r = (
             self.magnet_pcd / 2.0
             + self.magnet_pocket_diameter / 2.0
             + self.magnet_entry_chamfer
         )
-        lobe_outer_r = self.magnet_pcd / 2.0 + self.flange_lobe_radius
+        lobe_outer_r = self.flange_outer_radius
         if lobe_outer_r <= pocket_outer_r + 0.5:
             raise ValueError(
-                "flange_lobe_radius must provide >= 0.5 mm wall around magnet pocket entry"
+                "flange_outer_radius must provide >= 0.5 mm wall around magnet pocket entry"
             )
 
 
@@ -106,9 +118,8 @@ def magnet_pocket_centers(params: MagneticInterfaceParams) -> list[tuple[float, 
 def build_flange_2d_profile(params: MagneticInterfaceParams) -> Face:
     """Build the 2D outer 6-lobed flange silhouette centered at (0, 0)."""
     profile = Circle(params.flange_base_radius)
-    lobe_radius = params.magnet_pcd / 2.0
     for loc in PolarLocations(
-        radius=lobe_radius,
+        radius=params.flange_lobe_center_radius,
         count=params.magnet_count,
         start_angle=params.clocking_angle_deg,
     ):
@@ -262,7 +273,7 @@ def build_magnetic_test_coupon(
     theta_end = params.clocking_angle_deg + angle_step + sector_margin_deg
     theta_mid = 0.5 * (theta_start + theta_end)
     r_inner = params.bore_diameter / 2.0
-    r_outer = params.magnet_pcd / 2.0 + params.flange_lobe_radius + 25.0
+    r_outer = params.flange_outer_radius + 25.0
 
     wedge = Polygon(
         (0.0, 0.0),
