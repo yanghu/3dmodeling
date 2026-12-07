@@ -64,3 +64,4 @@ Reuse shared interfaces from `modeling.common` (such as `MagneticInterfaceParams
 ## Registered Projects
 
 - [`dw735_magnetic_dust_adapter`](src/modeling/projects/dw735_magnetic_dust_adapter/README.md) — 45° elbow magnetic dust port adapter for DeWalt DW735 / DW735X planers (single 12×3 mm magnet pockets, 4-position bayonet mount, plus quick fit-test coupons). Download built files directly from [`dist/dw735_magnetic_dust_adapter/`](dist/dw735_magnetic_dust_adapter/).
+- [`parallel_clamp_rack`](src/modeling/projects/parallel_clamp_rack/README.md) — Single-piece 4-slot parallel clamp wall rack (`208.74 × 177.80 × 63.50 mm`) preserving the `49.21 mm` clamp spacing, with flush edges, entry chamfers, root fillets, and 6-hole stud-aligned mounting. Download built files directly from [`dist/parallel_clamp_rack/`](dist/parallel_clamp_rack/).

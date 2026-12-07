@@ -1,0 +1,103 @@
+{
+  "parts": [
+    {
+      "name": "parallel_clamp_rack_4slot",
+      "is_valid": true,
+      "solid_count": 1,
+      "volume_cm3": 879.47,
+      "estimated_mass_g": {
+        "solid_petg_100pct": 1116.9,
+        "printed_petg_typical": 893.5
+      },
+      "bbox_mm": {
+        "min": [
+          -104.37,
+          -0.0,
+          0.0
+        ],
+        "max": [
+          104.37,
+          177.8,
+          63.5
+        ],
+        "size": [
+          208.74,
+          177.8,
+          63.5
+        ]
+      },
+      "files": {
+        "step": "parallel_clamp_rack_4slot.step",
+        "stl": "parallel_clamp_rack_4slot.stl",
+        "3mf": "parallel_clamp_rack_4slot.3mf",
+        "preview_png": "parallel_clamp_rack_4slot_preview.png"
+      }
+    }
+  ],
+  "metadata": {
+    "project": "parallel_clamp_rack",
+    "source_reference": "Expanded & optimized from 3-clamp 7x7x2.5 in STL",
+    "derived_dimensions_mm": {
+      "total_width": 208.74,
+      "height": 177.8,
+      "total_depth": 63.5,
+      "slot_pitch": 49.21,
+      "slot_centers_x": [
+        -73.815,
+        -24.605,
+        24.605,
+        73.815
+      ],
+      "screw_centers_xy": [
+        [
+          -91.87,
+          25.4
+        ],
+        [
+          -91.87,
+          152.4
+        ],
+        [
+          0.0,
+          25.4
+        ],
+        [
+          0.0,
+          152.4
+        ],
+        [
+          91.87,
+          25.4
+        ],
+        [
+          91.87,
+          152.4
+        ]
+      ]
+    },
+    "params": {
+      "slot_count": 4,
+      "slot_width": 11.11,
+      "middle_rib_width": 38.1,
+      "outer_rib_width": 25.0,
+      "height": 177.8,
+      "backplate_thickness": 12.7,
+      "shelf_depth": 50.8,
+      "ramp_start_y": 52.4,
+      "ramp_end_y": 99.5,
+      "shelf_top_y": 125.9,
+      "slot_entry_chamfer": 2.5,
+      "root_fillet_radius": 3.0,
+      "outer_corner_fillet": 3.0,
+      "screw_through_diameter": 4.8,
+      "screw_countersink_diameter": 8.6,
+      "screw_countersink_angle_deg": 82.0,
+      "screw_counterbore_diameter": 13.5,
+      "screw_counterbore_depth": 5.0,
+      "screw_counterbore_chamfer": 0.5,
+      "screw_bottom_y": 25.4,
+      "screw_top_y": 152.4,
+      "include_center_screws": true
+    }
+  }
+}
